@@ -1,9 +1,15 @@
-def cube(number):
-    return number*number*number
-def by_three(number):
-    if number %3 ==0:
-        return cube(number)
-    else:
-        return False
-print(by_three(3))
-print(by_three(4))
+try:
+    num1 = int(input("Enter the first number: "))
+    num2 = int(input("Enter the second number:"))
+    result = num1 / num2
+    print("The result is:", result)
+except ZeroDivisionError:
+    print("Error: Cannot divide by zero.")
+except ValueError:
+    print("Please enter valid integers.")
+except:
+    print("Wrong input.")
+else:
+    print("Division successful.")
+finally:
+    print("This will always execute, regardless of whether an exception occurred or not.")

@@ -1,7 +1,12 @@
-import math
-print("The Floor and Ceiling value of 23.56 are: ", str(math.floor(23.56)), "and", str(math.ceil(23.56)))
-x = 10
-y = -15
-print("The value of x after copying the sign from y is", str(math.copysign(x, y)))
-print("The absolute value of 96 and -56 are: ", str(math.fabs(96)), "and", str(math.fabs(-56)))
-print("The GCD of 48 and 180 is: ", str(math.gcd(48, 180)))
+weather = (1, 0, 0, 0, 1, 1, 0)
+sunny = 0
+rainy = 0
+for i in range (0, 7):
+    if(weather[i]==0):
+        rainy += 1
+    else:
+        sunny += 1
+if(sunny>rainy):
+    print("Good weather")
+else:
+    print("Bad weather")

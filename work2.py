@@ -1,26 +1,14 @@
-import random
-while True:
-    user_action = input("Enter a choice (rock, paper, scissors): ")
-    possible_actions = ["rock", "paper", "scissors"]
-    computer_action = random.choice(possible_actions)
-    print(f"\nYou chose {user_action}, computer chose {computer_action}.\n")
-    if user_action == computer_action:
-        print(f"Both players selected {user_action}. It's a tie!")
-    elif user_action == "rock":
-        if computer_action == "scissors":
-            print("Rock smashes scissors! You win!")
-        else:
-            print("Paper covers rock! You lose.")
-    elif user_action == "paper":
-        if computer_action == "rock":
-            print("Paper covers rock! You win!")
-        else:
-            print("Scissors cuts paper! You lose.")
-    elif user_action == "scissors":
-        if computer_action == "paper":
-            print("Scissors cuts paper! You win!")
-        else:
-            print("Rock smashes scissors! You lose.")
-    play_again = input("Play again? (y/n): ")
-    if play_again.lower() != "y":
-        break
+def palind(r):
+    e = len(r) -1
+    s = 0
+    while (s<e):
+        if (r[s] != r[e]):
+            return False
+        s+= 1
+        e-= 1
+    return True
+r = (1, 2, 3, 3, 2, 1)
+if palind(r):
+    print("The tuple is Flip Flop")
+else:
+    print("The tuple is not Flip Flop")

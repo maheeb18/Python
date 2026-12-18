@@ -1,13 +1,13 @@
-import random
-playing = True
-number = str(random.randint(0, 9))
-print("I will generate a number from 0 to 9, and you'll have to guess it.")
-print("The game ends when you have 1 hero.")
-while playing:
-    guess = input("Give me your best guess: \n")
-    if number == guess:
-        print("You win the game!")
-        print("The number was: " + number)
-        break
-    else:
-        print("Your guess isn't right, try again.")
+tuplex = ("tuple", False, 3.2, 1)
+print(tuplex)
+tuplex = (4, 6, 2, 8, 3, 1)
+print(tuplex)
+tuplex = tuplex + (9, )
+print(tuplex)
+tuple1 = (50, 70, 60, 80, 50)
+print(tuple1.count(50))
+tuplex = (2, 4, 3, 5, 4, 6, 7, 6)
+_slice = tuplex[3:5]
+print(_slice)
+_slice = tuplex[:6]
+print(_slice)

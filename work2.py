@@ -1,14 +1,8 @@
-def palind(r):
-    e = len(r) -1
-    s = 0
-    while (s<e):
-        if (r[s] != r[e]):
-            return False
-        s+= 1
-        e-= 1
-    return True
-r = (1, 2, 3, 3, 2, 1)
-if palind(r):
-    print("The tuple is Flip Flop")
-else:
-    print("The tuple is not Flip Flop")
+test_dict = {'Codingal' : 2, 'is' : 2, 'best' : 2, 'for' : 2, 'coding' : 1}
+print("The original dictionary : " + str(test_dict))
+K = 2
+res = 0
+for key in test_dict:
+    if test_dict[key] == K:
+        res = res + 1
+print("Frequency of K is : " + str(res))

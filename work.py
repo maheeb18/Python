@@ -1,13 +1,15 @@
-tuplex = ("tuple", False, 3.2, 1)
-print(tuplex)
-tuplex = (4, 6, 2, 8, 3, 1)
-print(tuplex)
-tuplex = tuplex + (9, )
-print(tuplex)
-tuple1 = (50, 70, 60, 80, 50)
-print(tuple1.count(50))
-tuplex = (2, 4, 3, 5, 4, 6, 7, 6)
-_slice = tuplex[3:5]
-print(_slice)
-_slice = tuplex[:6]
-print(_slice)
+student_data = {
+    "id1": {"name": "Sara", "class": "V", "subject_integration": "english, math, science"},
+    "id2": {"name": "David", "class": "V", "subject_integration": "english, math, science"},
+     "id3": {"name": "Sara", "class": "V", "subject_integration": "english, math, science"},
+     "id4": {"name": "David", "class": "V", "subject_integration": "english, math, science"},
+}
+result = {}
+seen_keys = []
+for student_id, details in student_data.items():
+    unique_key = (details["name"], details["class"], details["subject_integration"])
+    if unique_key not in seen_keys:
+        seen_keys.append(unique_key)
+        result[student_id] = details
+for k, v in result.items():
+    print(k, ":", v)

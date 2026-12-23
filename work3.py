@@ -1,12 +1,7 @@
-weather = (1, 0, 0, 0, 1, 1, 0)
-sunny = 0
-rainy = 0
-for i in range (0, 7):
-    if(weather[i]==0):
-        rainy += 1
-    else:
-        sunny += 1
-if(sunny>rainy):
-    print("Good weather")
-else:
-    print("Bad weather")
+country_code = {'India' : '0091',
+                'Australia' : '0061',
+                'Nepal' : '00977'}
+print("Country code for India -")
+print(country_code.get('India', 'Not Found'))
+print("Country code for Japan -")
+print(country_code.get('Japan', 'Not Found'))

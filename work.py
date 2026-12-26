@@ -1,15 +1,24 @@
-student_data = {
-    "id1": {"name": "Sara", "class": "V", "subject_integration": "english, math, science"},
-    "id2": {"name": "David", "class": "V", "subject_integration": "english, math, science"},
-     "id3": {"name": "Sara", "class": "V", "subject_integration": "english, math, science"},
-     "id4": {"name": "David", "class": "V", "subject_integration": "english, math, science"},
-}
-result = {}
-seen_keys = []
-for student_id, details in student_data.items():
-    unique_key = (details["name"], details["class"], details["subject_integration"])
-    if unique_key not in seen_keys:
-        seen_keys.append(unique_key)
-        result[student_id] = details
-for k, v in result.items():
-    print(k, ":", v)
+basket1 = {"apple", "mango", "banana", "apple", "grape"}
+basket2 = {"mango", "kiwi", "banana", "kiwi"}
+print("Basket 1:", basket1)
+print("Basket 2:", basket2)
+basket1.add("orange")
+print("Basket 1 after adding orange:", basket1)
+common_fruits = basket1.intersection(basket2)
+print("Fruits in both baskets:", common_fruits)
+import array as arr
+fruit_counts = arr.array('i', [3, 5, 2, 4])
+print("Fruit counts array:", fruit_counts)
+fruit_counts.insert(0, 1)
+print("Fruit counts after adding items:", fruit_counts)
+count_of_4 = fruit_counts.count(4)
+print("Number of times 4 appears:", count_of_4)
+fruit_counts.reverse()
+print("Reversed fruits counts array:", fruit_counts)
+print("")
+print("===== CLASS FRUIT BASKET ORGANIZER =====")
+print("Basket 1:", basket1)
+print("Basket 2:", basket2)
+print("Common fruits in both baskets:", common_fruits)
+print("Fruit counts:", fruit_counts)
+print("Number of times 4 appears in fruit counts:", count_of_4)

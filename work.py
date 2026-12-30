@@ -1,24 +1,25 @@
-basket1 = {"apple", "mango", "banana", "apple", "grape"}
-basket2 = {"mango", "kiwi", "banana", "kiwi"}
-print("Basket 1:", basket1)
-print("Basket 2:", basket2)
-basket1.add("orange")
-print("Basket 1 after adding orange:", basket1)
-common_fruits = basket1.intersection(basket2)
-print("Fruits in both baskets:", common_fruits)
-import array as arr
-fruit_counts = arr.array('i', [3, 5, 2, 4])
-print("Fruit counts array:", fruit_counts)
-fruit_counts.insert(0, 1)
-print("Fruit counts after adding items:", fruit_counts)
-count_of_4 = fruit_counts.count(4)
-print("Number of times 4 appears:", count_of_4)
-fruit_counts.reverse()
-print("Reversed fruits counts array:", fruit_counts)
+items = ["pencil", "eraser", "notebook", "sharpener", "glue"]
+stock_counts = [12, 0, 8, 5, 3]
+inventory = {item: count for item, count in zip(items, stock_counts)}
+print("Full Inventory:", inventory)
+in_stock_items = [item for item in items if inventory[item] > 0]
+print("Items in stock:", in_stock_items)
+chosen_item = input("Which item do you want to buy? ")
+if chosen_item not in inventory or inventory[chosen_item] == 0:
+    print(chosen_item, "is out of stock! Stopping the checker.")
+    exit()
+prices = [10, 5, 40, 15, 20]
+markup = int(input("Enter the markup amount to be added to every price: "))
+marked_up_prices = list(map(lambda p: p + markup, prices))
+print("Marked Up Prices:", marked_up_prices)
+item_index = items.index(chosen_item)
+chosen_price = marked_up_prices[item_index]
+print("Price of", chosen_item, "after markup is:", chosen_price)
+inventory[chosen_item] = inventory[chosen_item] - 1
+print(chosen_item, "purchased! Remaining stock: ", inventory[chosen_item])
 print("")
-print("===== CLASS FRUIT BASKET ORGANIZER =====")
-print("Basket 1:", basket1)
-print("Basket 2:", basket2)
-print("Common fruits in both baskets:", common_fruits)
-print("Fruit counts:", fruit_counts)
-print("Number of times 4 appears in fruit counts:", count_of_4)
+print("===== SCHOOL STORE INVENTORY CHECKER =====")
+print("Item Bought:", chosen_item)
+print("Price paid:", chosen_price)
+print("Updated inventory:", inventory)
+print("===================================")
